@@ -1,22 +1,22 @@
 <!ENTITY gsettings.disabledWizardNotice "Some options were disabled due to being launched from wizard.">
 
-<!ENTITY gsettings.welcome "Bem-vindo">
+<!ENTITY gsettings.welcome "Bem-vindo(a)">
 
 <!ENTITY gsettings.design		"Desenho">
 <!ENTITY gsettings.behaviour	"Comportamento">
 <!ENTITY gsettings.pages		"Páginas">
 <!ENTITY gsettings.theme		"Tema">
-<!ENTITY gsettings.people		"Persoas">
+<!ENTITY gsettings.people		"Pessoas">
 
-<!ENTITY gsettings.chromiumExperiments	"Experimentos do Chromium">
+<!ENTITY gsettings.chromiumExperiments	"Experiências do Chromium">
 <!ENTITY gsettings.developerOptions		"Opções de programador">
 
 <!ENTITY gsettings.help		"Ajuda">
 <!ENTITY gsettings.about	"Acerca">
 
-<!ENTITY gsettings.welcomeTo "Welcome to">
+<!ENTITY gsettings.welcomeTo "Bem-vindo ao">
 
-<!ENTITY gsettings.supportTheProject "Support the project">
+<!ENTITY gsettings.supportTheProject "Suporte o projeto">
 
 <!ENTITY gsettings.designDescription				"Choose your preferred design, or change the way the titlebar looks and behaves">
 <!ENTITY gsettings.behaviourDescription				"Manage Geckium's branding, how themes function, and adjust other behavior in Geckium">
@@ -25,37 +25,37 @@
 <!ENTITY gsettings.peopleDescription				"Choose how you want the people button to look">
 <!ENTITY gsettings.chromiumExperimentsDescription	"Enable or disable scrapped options from throughout Chromium's history">
 
-<!ENTITY gsettings.automatic "Automatic">
+<!ENTITY gsettings.automatic "Automático">
 
 <!ENTITY gsettings.titlebar								"Barra de título">
 <!ENTITY gsettings.titlebarStyle						"Estilo da barra de título e do interfaz">
-<!ENTITY gsettings.titlebarStyleWin8NoGaps				"Windows (gapless)">
+<!ENTITY gsettings.titlebarStyleWin8NoGaps				"Windows (sem espaços)">
 <!ENTITY gsettings.titlebarStyleLinuxAlpha				"Linux (Alpha)">
 <!ENTITY gsettings.titlebarMode							"Modo da barra de título">
 <!ENTITY gsettings.titlebarModeDisclaimer				"Some titlebar styles will ignore this setting">
-<!ENTITY gsettings.titlebarModeSystem					"System Borders">
-<!ENTITY gsettings.titlebarModeCompact					"Compact Borders">
+<!ENTITY gsettings.titlebarModeSystem					"Bordas do sistema">
+<!ENTITY gsettings.titlebarModeCompact					"Bordas compactas">
 <!ENTITY gsettings.titlebarInThemesIsSys				"Use system borders in compatible Chromium Themes">
 <!ENTITY gsettings.titlebarInThemesIsSysDisclaimer		"Requires system borders to be enabled or used by your titlebar style">
 <!ENTITY gsettings.nativeTitlebarButtonsSize			"Native Titlebar Buttons Size">
 <!ENTITY gsettings.nativeTitlebarButtonsSizeDescription	"Required for Native Titlebar Buttons and Tabs to be sized properly">
 <!ENTITY gsettings.customWidthInPixels					"Custom width (in pixels)">
 
-<!ENTITY gsettings.availablePresets	"Available presets">
-<!ENTITY gsettings.resetOverrides	"Reset overrides">
+<!ENTITY gsettings.availablePresets	"Presets disponívels">
+<!ENTITY gsettings.resetOverrides	"Restaurar as sobreposições">
 
 <!ENTITY gsettings.mainInterface				"Interfaz Principal">
 <!ENTITY gsettings.overrideVisualStylePreset	"Assumir os presets de estilo visual">
 
 <!ENTITY gsettings.newTab "Novo separador">
 
-<!ENTITY gsettings.quickAccess			"Quick access">
-<!ENTITY gsettings.designToBehaviour	"Manage branding, toolbar items and theme behavior...">
-<!ENTITY gsettings.designToPages		"Manage new tab page contents...">
-<!ENTITY gsettings.designToThemes		"Change or manage themes...">
-<!ENTITY gsettings.designToExperiments	"Explore scrapped Chromium design options...">
+<!ENTITY gsettings.quickAccess			"Acesso rápido">
+<!ENTITY gsettings.designToBehaviour	"Gerir marca, ítens da barra de ferramentas e o comportamento do tema...">
+<!ENTITY gsettings.designToPages		"Gerir os contéudos da página de novo separador...">
+<!ENTITY gsettings.designToThemes		"Cambiar ou gerir temas...">
+<!ENTITY gsettings.designToExperiments	"Explorar opções de desenho Chromium canceladas...">
 
-<!ENTITY gsettings.privacy			"Privacy">
+<!ENTITY gsettings.privacy			"Privacidade">
 <!ENTITY gsettings.hideAccountInfo	"Ocultar a informação da conta">
 <!ENTITY gsettings.willHideInfoFrom	"This setting will hide your name and e-mail from places such as People button and New Tab page">
 
@@ -118,9 +118,9 @@
 <!ENTITY gsettings.name				"Nome">
 <!ENTITY gsettings.addAnApp			"Adicionar uma aplicação">
 
-<!ENTITY gsettings.pagesToDesign	"Cambiar o desenho da página de "Novo separador"...">
+<!ENTITY gsettings.pagesToDesign	'Cambiar o desenho da página de novo separador...'>
 <!ENTITY gsettings.pagesToBehaviour	"Gerir o comportamento de temas na página...">
-<!ENTITY gsettings.pagesToTheme		"Personalizar a página de "Novo separador" com os temas...">
+<!ENTITY gsettings.pagesToTheme		'Personalizar a página de "Novo separador" com os temas...'>
 
 <!ENTITY gsettings.appearance			"Aspecto">
 <!ENTITY gsettings.openChrThemesFolder	"Abrir pasta de temas do Chromium">
@@ -134,7 +134,7 @@
 <!ENTITY gsettings.doNotThemeToolbars		"Não estilizar as barras">
 
 <!ENTITY gsettings.geckiumYouSource		"Fonte de cor do Geckium You">
-<!ENTITY gsettings.geckiumYouDisclaimer	"Chrome 58 não é soportado por o Geckium You">
+<!ENTITY gsettings.geckiumYouDisclaimer	"O Chrome 58 não é suportado por o Geckium You">
 <!ENTITY gsettings.grey					"Cinzento">
 <!ENTITY gsettings.w3cAccentColor		"Cor de acento">
 <!ENTITY gsettings.rgb		            "RGB">
@@ -215,8 +215,8 @@
 <!ENTITY gsettings.modalGkBranchesDescription					"The different Geckium branches are for different forks of Firefox, some change the UI too heavily meaning that we have to do some things differently.">
 <!ENTITY gsettings.modalGkBranchesCurrent						"Current Branch:">
 
-<!ENTITY gsettings.delete	"Delete">
-<!ENTITY gsettings.create	"Create">
+<!ENTITY gsettings.delete	"Eliminar">
+<!ENTITY gsettings.create	"Criar">
 
 <!ENTITY gsettings.ATFTitlebuttons								"AeroThemeFox titlebar style">
-<!ENTITY gsettings.ATFBasic                                     "Usar tema básico de Windows">
+<!ENTITY gsettings.ATFBasic                                     "Use Windows Basic theme">
