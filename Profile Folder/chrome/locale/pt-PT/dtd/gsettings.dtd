@@ -69,8 +69,8 @@
 <!ENTITY gsettings.tabManagerDescription		'Enables the "arrow button" with the list of open tabs in the tabbar'>
 <!ENTITY gsettings.hideExtensionsMenuButton		"Hide extensions menu button">
 
-<!ENTITY gsettings.macOSZoomIsFullscreen			"Replace Zoom with Full screen in macOS Titlebar Style">
-<!ENTITY gsettings.macOSZoomIsFullscreenDisclaimer	"This option only works on Windows and Linux">
+<!ENTITY gsettings.macOSZoomIsFullscreen			"Sustituir o Zoom com Ecrã completo no estilo de barra de título macOS">
+<!ENTITY gsettings.macOSZoomIsFullscreenDisclaimer	"Esta opção só funciona no Windows e Linux">
 
 <!ENTITY gsettings.themes								"Temas">
 <!ENTITY gsettings.accommodateChrThemes					"Accommodate Chromium Themes to designs they were not made for">
@@ -79,24 +79,24 @@
 <!ENTITY gsettings.chrThemeFallbacksDisclaimer			"Themes with image textures will ignore this setting">
 <!ENTITY gsettings.enabled								"Activado">
 <!ENTITY gsettings.disabled								"Desactivado">
-<!ENTITY gsettings.chrThemesMustAero					"Force all Chromium Themes to use System Borders">
+<!ENTITY gsettings.chrThemesMustAero					"Forçar as bordas do sistema em todos os temas Chromium">
 <!ENTITY gsettings.chrThemesMustAeroDisclaimer			"Requires system borders in compatible Chromium Themes to be enabled">
-<!ENTITY gsettings.forceColorizeAddressBar				"Colorize Address Bar according to custom theme">
+<!ENTITY gsettings.forceColorizeAddressBar				"Colorir a barra de endereços segundo o tema personalizado">
 <!ENTITY gsettings.forceColorizeAddressBarDisclaimer	"Requires Geckium Firefox Theme mode or a compatible Chromium Theme">
-<!ENTITY gsettings.firefoxThemeOnTitlebuttons			"Apply toolbar background to titlebar buttons">
+<!ENTITY gsettings.firefoxThemeOnTitlebuttons			"Aplicar fundo da barra de ferramentas a os botões da barra de título">
 <!ENTITY gsettings.firefoxThemeOnTitlebuttonsDisclaimer	"Some titlebar styles will ignore this setting">
-<!ENTITY gsettings.colorizeTabGlareEffect				"Colorize tab glare effect according to custom theme">
+<!ENTITY gsettings.colorizeTabGlareEffect				"Colorir o brilho do separador segundo o tema personalizado">
 <!ENTITY gsettings.colorizeTabGlareEffectDescription	"Colorizes the tab hover effect">
 <!ENTITY gsettings.themeNewTabFooter					"Theme new tab footer according to applied custom theme">
 
-<!ENTITY gsettings.gtkIconsInToolbarItems			"System icons in toolbar items">
-<!ENTITY gsettings.gtkIconsInToolbarItemsDisclaimer	"Requires Linux with GTK+ theme enabled">
+<!ENTITY gsettings.gtkIconsInToolbarItems			"Ícones de sistema nos ítens da barra de ferramentas">
+<!ENTITY gsettings.gtkIconsInToolbarItemsDisclaimer	"É necessário activar o tema Linux com GTK+">
 <!ENTITY gsettings.official							"Oficial">
-<!ENTITY gsettings.allToolbarItems					"All toolbar items">
+<!ENTITY gsettings.allToolbarItems					"Todos os ítens da barra de ferramentas">
 <!ENTITY gsettings.none								"Nenhum">
 
-<!ENTITY gsettings.websitePinningInEveryEra				"Website pinning in every era">
-<!ENTITY gsettings.websitePinningInEveryEraDescription	"Displays the pin button in every design">
+<!ENTITY gsettings.websitePinningInEveryEra				"Afixar os sites em todas as épocas">
+<!ENTITY gsettings.websitePinningInEveryEraDescription	"Mostra o botão de fixação em todos os desenhos">
 
 <!ENTITY gsettings.downloadShelf					"Barra de transferências">
 <!ENTITY gsettings.disableDownloadShelf				"Desactivar barra de transferências">
@@ -106,9 +106,9 @@
 <!ENTITY gsettings.chooseAbout	"Escolher estilo de acerca">
 <!ENTITY gsettings.ask			"Perguntar">
 
-<!ENTITY gsettings.behaviourToDesign		"Switch design or manage overrides...">
-<!ENTITY gsettings.behaviourToTheme			"Apply a theme to observe behavior changes...">
-<!ENTITY gsettings.behaviourToExperiments	"Explore scrapped Chromium behavior options...">
+<!ENTITY gsettings.behaviourToDesign		"Cambiar o desenho ou gerir sobreposições...">
+<!ENTITY gsettings.behaviourToTheme			"Aplicar ao tema para observar mudanças de comportamento...">
+<!ENTITY gsettings.behaviourToExperiments	"Explorar opções de comportamento de Chromium canceladas...">
 
 <!ENTITY gsettings.appsList			"Lista de aplicações">
 <!ENTITY gsettings.restoreDefaults	"Restaurar ao predefinido">
@@ -165,12 +165,12 @@
 
 <!ENTITY gsettings.peopleButton			"Botão de pessoas">
 <!ENTITY gsettings.peopleButtonStyle	"Estilo de botão de pessoas">
-<!ENTITY gsettings.avatarBesideTabs		"Avatar beside Tabs">
+<!ENTITY gsettings.avatarBesideTabs		"Avatar ao lado dos separadores">
 <!ENTITY gsettings.titlebarButton		"Botão da barra de ferramentas">
 
 <!ENTITY gsettings.avatar					"Avatar">
 <!ENTITY gsettings.avatarSource				"Fonte do avatar">
-<!ENTITY gsettings.avatarSourceDisclaimer	"Firefox Account will only display if signed in">
+<!ENTITY gsettings.avatarSourceDisclaimer	"A conta do Firefox só se vai mostrar se iniciares sessão">
 <!ENTITY gsettings.firefoxAccount			"Conta Firefox">
 <!ENTITY gsettings.selectYourAvatar			"Seleccionar o teu avatar">
 <!ENTITY gsettings.imagePath				"Diretório da imagem">
@@ -182,7 +182,7 @@
 
 <!ENTITY gsettings.flags 'Flags - also available via "about:flags"'>
 
-<!ENTITY gsettings.createYourGecko	"Create your own gecko Decor!">
+<!ENTITY gsettings.createYourGecko	"Criar o teu próprio Decor de Gecko!">
 <!ENTITY gsettings.export			"Exportar">
 
 <!ENTITY gsettings.clearStartupCacheAndRestartWithWizard	"Limpar o cache de início e reiniciar com o wizard">
@@ -190,13 +190,13 @@
 <!ENTITY gsettings.clearStartupCacheAndRestartBrowser		"Limpar o cache de início e reiniciar o navegador">
 
 <!ENTITY gsettings.usefulLinks	"Ligações úteis">
-<!ENTITY gsettings.faq			"Frequently Asked Questions">
+<!ENTITY gsettings.faq			"Perguntas Frequentes">
 
-<!ENTITY gsettings.checkForUpdates			"Check for Updates">
-<!ENTITY gsettings.automaticUpdateChecker	"Automatic Update Checker">
-<!ENTITY gsettings.branch					"Branch">
-<!ENTITY gsettings.creditsTitle				"Credits">
-<!ENTITY gsettings.creditsDescription		"List of developers, contributors and testers">
+<!ENTITY gsettings.checkForUpdates			"Procurar atualizações">
+<!ENTITY gsettings.automaticUpdateChecker	"Procurador de atualizações automático">
+<!ENTITY gsettings.branch					"Branch (Ramo)">
+<!ENTITY gsettings.creditsTitle				"Créditos">
+<!ENTITY gsettings.creditsDescription		"Lista de programadores, contribuidores, e provadores">
 <!ENTITY gsettings.version					"Versão">
 <!ENTITY gsettings.updateChannel			"Canal de atualizações">
 <!ENTITY gsettings.basedOnVersion			"Basado em versão">
