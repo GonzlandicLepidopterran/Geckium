@@ -41,7 +41,7 @@
 <!ENTITY gsettings.nativeTitlebarButtonsSizeDescription	"Required for Native Titlebar Buttons and Tabs to be sized properly">
 <!ENTITY gsettings.customWidthInPixels					"Custom width (in pixels)">
 
-<!ENTITY gsettings.availablePresets	"Presets disponívels">
+<!ENTITY gsettings.availablePresets	"Presets disponíveis">
 <!ENTITY gsettings.resetOverrides	"Restaurar as sobreposições">
 
 <!ENTITY gsettings.mainInterface				"Interfaz Principal">
